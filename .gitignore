@@ -1,0 +1,46 @@
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+ENV/
+
+# Dépendances Node.js & builds
+node_modules/
+dist/
+build/
+.vite/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Variables d'environnement & secrets locaux (sauf templates)
+.env
+.env.*
+!.env.example
+
+# Bases de données locales SQLite
+*.db
+*.sqlite
+*.sqlite*
+*.db-wal
+*.db-shm
+
+# Fichiers logs importés & logs système (sauf démo fictive sample_auth.log)
+uploads/*
+!uploads/.gitkeep
+*.log
+!sample_auth.log
+
+# Fichiers OS & éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,30 @@
+# NetSentinel — Backend Dependencies
+# Python 3.11+
+
+# Web framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# ORM & Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.20.0
+
+# Validation
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+
+# File upload support
+python-multipart>=0.0.9
+aiofiles>=23.2.1
+
+# Network scanning
+scapy>=2.5.0
+python-nmap>=0.7.1
+netifaces>=0.11.0
+
+# MAC vendor lookup
+mac-vendor-lookup>=0.1.12
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
